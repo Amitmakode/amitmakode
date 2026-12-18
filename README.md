@@ -83,15 +83,7 @@
 </table>
 
 
-## 🎯 Role Spotlight — Data Science Career Paths
 
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=52&duration=4000&pause=2000&color=ff4d00&center=true&vCenter=true&repeat=true&width=1200&height=80&lines=Business+Analyst;Data+Analyst;Data+Scientist;Data+Engineer;ML+Engineer;AI%2FML+Engineer;GenAI+Engineer;GenAI+%26+Cloud+Engineer" alt="Typing SVG" />
-</p>
-
-
-> "Data can tell stories, but only if you know how to listen."
 
 
 <!--THEME_FOOTER_START-->
