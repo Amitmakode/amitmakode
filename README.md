@@ -20,37 +20,6 @@
   <img src="https://img.shields.io/github/followers/amitmakode?label=Followers&style=for-the-badge&color=2c5364"/>
 </p>
 
-<p align="center">
-  <a href="mailto:amitmakode007@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://linkedin.com/in/amitmakode">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://amitmakode.github.io/">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-  </a>
-  <a href="https://github.com/amitmakode">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
-
-<!-- ================= EXPERTISE BADGES ================= -->
-<p align="center">
-  <img src="https://img.shields.io/badge/Data%20Scientist-00C9A7?style=flat-square&logo=databricks&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Machine%20Learning-2c5364?style=flat-square&logo=scikitlearn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Deep%20Learning-0f2027?style=flat-square&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Statistics-00C9A7?style=flat-square&logo=numpy&logoColor=white"/>
-  <br/>
-  <img src="https://img.shields.io/badge/Computer%20Vision-2c5364?style=flat-square&logo=opencv&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NLP-0f2027?style=flat-square&logo=googlechrome&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-00C9A7?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-2c5364?style=flat-square&logo=postgresql&logoColor=white"/>
-  <br/>
-  <img src="https://img.shields.io/badge/Power%20BI-0f2027?style=flat-square&logo=powerbi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Advanced%20Excel-00C9A7?style=flat-square&logo=microsoftexcel&logoColor=white"/>
-</p>
-
 ---
 
 ## 🚀 What Defines Me as a Data Scientist
