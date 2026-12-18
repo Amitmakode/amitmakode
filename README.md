@@ -9,7 +9,7 @@
 <!--THEME_TYPING_START-->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=FF512F&center=true&vCenter=true&width=650&lines=Data+Scientist+%40+India+%7C;Building+%26+Deploying+AI%2FML+Models;Exploring+Generative+AI+%26+LLMs;Turning+Data+into+Actionable+Stories" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=FF512F&center=true&vCenter=true&width=650&lines=Data+Scientist+%40+India;Building+%26+Deploying+AI%2FML+Models;Exploring+Generative+AI+%26+LLMs;Turning+Data+into+Actionable+Stories" alt="Typing SVG" />
   </a>
 </p>
 <!--THEME_TYPING_END-->
