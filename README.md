@@ -90,17 +90,9 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=52&duration=4000&pause=2000&color=ff4d00&center=true&vCenter=true&repeat=true&width=1200&height=80&lines=Business+Analyst;Data+Analyst;Data+Scientist;Data+Engineer;ML+Engineer;AI%2FML+Engineer;GenAI+Engineer;GenAI+%26+Cloud+Engineer" alt="Typing SVG" />
 </p>
 
----
-
-## 💡 Quote
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=4000&pause=2000&color=00C9A7&center=true&vCenter=true&width=1200&height=60&lines=%22Success+is+the+sum+of+small+efforts%2C+repeated+day+in+and+day+out.%22+%E2%80%94+Robert+Collier;%22It%27s+not+that+I%27m+so+smart.+It%27s+just+that+I+stay+with+problems+longer.%22+%E2%80%94+Albert+Einstein;%22The+beautiful+thing+about+learning+is+that+no+one+can+take+it+away+from+you.%22+%E2%80%94+B.B.+King;%22The+only+way+to+do+great+work+is+to+love+what+you+do.%22+%E2%80%94+Steve+Jobs;%22Stay+hungry%2C+stay+foolish.%22+%E2%80%94+Steve+Jobs" alt="Rotating Quotes"/>
-</p>
 
 > "Data can tell stories, but only if you know how to listen."
 
----
 
 <!--THEME_FOOTER_START-->
 <p align="center">
